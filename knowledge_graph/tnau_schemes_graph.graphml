@@ -1,0 +1,1249 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d0" for="node" attr.name="type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Tnau Agritech Portal">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Paddy Schemes">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Assistance To The Farmers For Quality Seed Production">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Seed Multiplication Scheme Of Paddy">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Tamil Nadu">
+      <data key="d0">District</data>
+    </node>
+    <node id="Assistant Agricultural Officer At The Village Level">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer At The Block Level">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Assistant Director Of Agriculture At The Block Level">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Seed Certification Officers">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Joint Director Of Agriculture At The District Level">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Cereals Development Programme - Paddy">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Assistant Seed Officer">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Deputy Agricultural Officer">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Agricultural Officer At The Block Level">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Integrated Pest Management Demonstration Cum Training">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Tamil Nadu Agricultural Modernization And Water Bodies Restoration Management (Iamwarm)">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Seed Village Scheme">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Three Days Training On Seed Production Technology">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Assistant Seed Officer /Deputy Agricultural Officer / Agricultural Officer At The Block Level">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Supply Of Storage Bin">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="The Assistant Director Of Agriculture At The Block Level">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="The Joint Director Of Agriculture At The District Level">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="National Food Security Mission Rice">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Nagapattinam">
+      <data key="d0">District</data>
+    </node>
+    <node id="Pudukkottai">
+      <data key="d0">District</data>
+    </node>
+    <node id="Ramnad">
+      <data key="d0">District</data>
+    </node>
+    <node id="Sivaganga">
+      <data key="d0">District</data>
+    </node>
+    <node id="Tiruvarur">
+      <data key="d0">District</data>
+    </node>
+    <node id="Hybrid Rice Seeds">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Micro Nutrients">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Conoweeder And Other Farm Implements">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Plant Protection Chemicals And Bio-Pesticides">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Transplanter">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="National Food Security Mission Rice Districts">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Sf / Mf / Women Farmers">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Sc Farmers">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="St Farmers">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Agricultural Mechanisation Programme">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Land Development Scheme Area Of Operation">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="All Districts (Except Chennai)">
+      <data key="d0">District</data>
+    </node>
+    <node id="All Districts">
+      <data key="d0">District</data>
+    </node>
+    <node id="Assistant Executive Engineer, Aed In The Revenue Division">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Executive Engineer, Aed In The District">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Superintending Engineer, Aed In The Region">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Agricultural Engineering Department">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Farmers">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Assistant Executive Engineer">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Executive Engineer">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Superintending Engineer">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Chief Engineer">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="National Agriculture Development Programme (Nadp)">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Tractor">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Bulldozer">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Tractor Mounted Combine Harvester">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Class Crop Tiger Combine Harvesters Rubber Track Type">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Agricultural Mechanisation">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Dry Land Development">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Land Resources Inventory And Gis Data Base">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Rain Water Harvesting And Runoff Management Programme">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Nabard Assisted Rain Water Harvesting Programme">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Newly Developed Agricultural Implements">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Conventional Machinery">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Harvesting Programme">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Kanchipuram">
+      <data key="d0">District</data>
+    </node>
+    <node id="Thiruvallur">
+      <data key="d0">District</data>
+    </node>
+    <node id="Villupuram">
+      <data key="d0">District</data>
+    </node>
+    <node id="Cuddalore">
+      <data key="d0">District</data>
+    </node>
+    <node id="Vellore">
+      <data key="d0">District</data>
+    </node>
+    <node id="Salem">
+      <data key="d0">District</data>
+    </node>
+    <node id="Erode">
+      <data key="d0">District</data>
+    </node>
+    <node id="Namakkal">
+      <data key="d0">District</data>
+    </node>
+    <node id="Trichy">
+      <data key="d0">District</data>
+    </node>
+    <node id="Perambalur">
+      <data key="d0">District</data>
+    </node>
+    <node id="Karur">
+      <data key="d0">District</data>
+    </node>
+    <node id="Dindigul">
+      <data key="d0">District</data>
+    </node>
+    <node id="Theni">
+      <data key="d0">District</data>
+    </node>
+    <node id="Virudhunagar">
+      <data key="d0">District</data>
+    </node>
+    <node id="Thoothukudi">
+      <data key="d0">District</data>
+    </node>
+    <node id="Coimbatore">
+      <data key="d0">District</data>
+    </node>
+    <node id="Nilgiris">
+      <data key="d0">District</data>
+    </node>
+    <node id="Percolation Ponds">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Check Dams">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Farm Ponds">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Unused Wells">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Village Tanks">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Village Development Association">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Watershed Association">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Replacement Of Old Pumpsets With New Pumpsets">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Replacement Of Old, Inefficient Electrical Pumpsets With New Bis Pumpsets And Renewal Of Electrical Accessories">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Subsidy For Sc/St Farmers">
+      <data key="d0">Subsidy</data>
+    </node>
+    <node id="Subsidy For Other Farmers">
+      <data key="d0">Subsidy</data>
+    </node>
+    <node id="The Farmers Having Agricultural Wells With Old, Inefficient Electrical Pump Sets In All The Districts Of Tamil Nadu (Except Chennai)">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Nandanam">
+      <data key="d0">District</data>
+    </node>
+    <node id="Chennai-35">
+      <data key="d0">District</data>
+    </node>
+    <node id="Crop Insurance Scheme">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="State Government">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Agriculture Department">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Women Self Help Groups">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Conoweeder">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Marker">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="National Agricultural Insurance Scheme (Nais)">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Agricultural Insurance Corporation">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Small And Marginal Farmers">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Farmers Enrolled In This Insurance Scheme">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Paddy">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Banana">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Tapioca">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Ginger">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Turmeric">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Pineapple">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Nais_Scheme">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Agricultural_Insurance_Corporation">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Coconut_Crop_Insurance_Scheme">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="National_Agricultural_Insurance_Company">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Kerala">
+      <data key="d0">District</data>
+    </node>
+    <node id="Individual">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Community">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Other">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Any_Farmer_Covered">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Subsidy">
+      <data key="d0">Subsidy</data>
+    </node>
+    <node id="Eligibility_Criteria">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Agriculture_Department">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Local_Self_Government_Institutions">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Http://Www.Agriculture-Industry-India.Com/Agro-Programme-Schemes/Credit3.Htm">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Integrated Pest Management System">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Http://Www.Keralaagriculture.Gov.In">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Sustainable Development Of Rice Based Farming System">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Kudumbasree">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Family">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Women">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Children">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Any Farmer Engaged In Cultivation Of Rice">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Rashtriya Krishi Vikas Yojana (Rkvy)">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Central Government">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Local Self Government Institutions">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Agricultural Plan Of The State">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Yield Gap Reduction">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Maximisation Of Returns To Farmers">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Quantifiable Changes In Production">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Allocation For The Scheme">
+      <data key="d0">Subsidy</data>
+    </node>
+    <node id="Beneficiaries">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Benefits">
+      <data key="d0">Subsidy</data>
+    </node>
+    <node id="Eligibility Criteria">
+      <data key="d0">Department</data>
+    </node>
+    <node id="How To Avail">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Reference Url">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Marco Management Rice Development">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Karnataka">
+      <data key="d0">District</data>
+    </node>
+    <node id="Seed Production Programmes">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Land And Infrastructure Development">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Assistance For Purchase Of Hyv Seed">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Assistance For Soil Ameliorants">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Plant Protection In Rice">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Promotion Of Inm In Rice">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Assistance For Seedicides">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Minikit Programme For Rice">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Integrated Pest Management">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Plant Protection Adviser">
+      <data key="d0">Officer</data>
+    </node>
+    <node id="Gramin Bhandaran Yojna">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="State Departments Of Agriculture">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Pledge Loan Scheme">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Financial Institutions/Banks">
+      <data key="d0">Farmergroup</data>
+    </node>
+    <node id="Agricultural Marketing Infrastructure">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="National Agriculture Policy">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Task Force On Agricultural Credit">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Co-Operatives">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Commercial Banks">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Regional Rural Banks">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Institutional Credit">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Short Term Loan">
+      <data key="d0">Subsidy</data>
+    </node>
+    <node id="Medium Term Loan">
+      <data key="d0">Subsidy</data>
+    </node>
+    <node id="Long Term Loan">
+      <data key="d0">Subsidy</data>
+    </node>
+    <node id="Crop Loan">
+      <data key="d0">Subsidy</data>
+    </node>
+    <node id="Produce Marketing Loan">
+      <data key="d0">Subsidy</data>
+    </node>
+    <node id="Kisan Credit Card Scheme (Kccs)">
+      <data key="d0">Subsidy</data>
+    </node>
+    <node id="Agricultural Term Loan">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Integrated Cereal Development Programme (Icdp)-Rice">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Farmers Field School">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Field Demonstration">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Ipm Demonstration">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Seed Distribution">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Farmers Training">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Sprayer P.P. Equipment">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Hand Tool">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Farm Implements">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Power Tiller">
+      <data key="d0">Machinery</data>
+    </node>
+    <node id="Eligibility Criteria - All Categories Of Farmers">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Beneficiaries - Individual, Family, Community, Women, Other">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Subsidy Details">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="How To Avail - District Agriculture Officer">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Sponsored By Central Government">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Funding Pattern - 100% Funded By Government Of India">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Ministry/Department - Department Of Agriculture &amp; Cooperation">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Objective - Increase Productivity">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Eligibility Criteria - All States">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="How To Avail - State Departments Of Agriculture">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Minimum Support Price Scheme">
+      <data key="d0">Scheme</data>
+    </node>
+    <node id="Commission For Agricultural Costs And Prices">
+      <data key="d0">Department</data>
+    </node>
+    <node id="National Agricultural Co-Operative Marketing Federation">
+      <data key="d0">Department</data>
+    </node>
+    <node id="General Insurance Corporation Of India (Gic)">
+      <data key="d0">Department</data>
+    </node>
+    <node id="Tnau">
+      <data key="d0">Department</data>
+    </node>
+    <edge source="Tnau Agritech Portal" target="Paddy Schemes">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Assistance To The Farmers For Quality Seed Production" target="Seed Multiplication Scheme Of Paddy">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Assistance To The Farmers For Quality Seed Production" target="Assistant Agricultural Officer At The Village Level">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Assistance To The Farmers For Quality Seed Production" target="Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer At The Block Level">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Assistance To The Farmers For Quality Seed Production" target="Assistant Director Of Agriculture At The Block Level">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Seed Multiplication Scheme Of Paddy" target="Tamil Nadu">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Assistant Agricultural Officer At The Village Level" target="Three Days Training On Seed Production Technology">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Cereals Development Programme - Paddy" target="Assistant Director Of Agriculture At The Block Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Cereals Development Programme - Paddy" target="Seed Certification Officers">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Cereals Development Programme - Paddy" target="Joint Director Of Agriculture At The District Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Cereals Development Programme - Paddy" target="Assistant Agricultural Officer At The Village Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Cereals Development Programme - Paddy" target="Assistant Seed Officer">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Cereals Development Programme - Paddy" target="Deputy Agricultural Officer">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Cereals Development Programme - Paddy" target="Agricultural Officer At The Block Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Integrated Pest Management Demonstration Cum Training" target="Assistant Seed Officer">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Integrated Pest Management Demonstration Cum Training" target="Deputy Agricultural Officer">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Integrated Pest Management Demonstration Cum Training" target="Agricultural Officer At The Block Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Tamil Nadu Agricultural Modernization And Water Bodies Restoration Management (Iamwarm)" target="Assistant Agricultural Officer At The Village Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Seed Village Scheme" target="Assistant Agricultural Officer At The Village Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Three Days Training On Seed Production Technology" target="Assistant Seed Officer /Deputy Agricultural Officer / Agricultural Officer At The Block Level">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Assistant Seed Officer /Deputy Agricultural Officer / Agricultural Officer At The Block Level" target="Supply Of Storage Bin">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Supply Of Storage Bin" target="The Assistant Director Of Agriculture At The Block Level">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="The Assistant Director Of Agriculture At The Block Level" target="The Joint Director Of Agriculture At The District Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="National Food Security Mission Rice" target="Nagapattinam">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="National Food Security Mission Rice" target="Pudukkottai">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="National Food Security Mission Rice" target="Ramnad">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="National Food Security Mission Rice" target="Sivaganga">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="National Food Security Mission Rice" target="Tiruvarur">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Hybrid Rice Seeds" target="National Food Security Mission Rice Districts">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Micro Nutrients" target="National Food Security Mission Rice Districts">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Conoweeder And Other Farm Implements" target="National Food Security Mission Rice Districts">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Plant Protection Chemicals And Bio-Pesticides" target="National Food Security Mission Rice Districts">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Transplanter" target="National Food Security Mission Rice Districts">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="National Food Security Mission Rice Districts" target="Sf / Mf / Women Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="National Food Security Mission Rice Districts" target="Sc Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="National Food Security Mission Rice Districts" target="St Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="National Food Security Mission Rice Districts" target="Assistant Agricultural Officer At The Village Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="National Food Security Mission Rice Districts" target="Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer At The Block Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="National Food Security Mission Rice Districts" target="Assistant Director Of Agriculture At The Block Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="National Food Security Mission Rice Districts" target="Joint Director Of Agriculture At The District Level">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Agricultural Mechanisation Programme" target="National Food Security Mission Rice Districts">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Agricultural Mechanisation Programme" target="All Districts (Except Chennai)">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Agricultural Mechanisation Programme" target="Assistant Executive Engineer, Aed In The Revenue Division">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Agricultural Mechanisation Programme" target="Executive Engineer, Aed In The District">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Agricultural Mechanisation Programme" target="Superintending Engineer, Aed In The Region">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Agricultural Mechanisation Programme" target="Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Land Development Scheme Area Of Operation" target="All Districts">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Agricultural Engineering Department" target="Farmers">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Agricultural Engineering Department" target="Nandanam">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Agricultural Engineering Department" target="Chennai-35">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Farmers" target="Assistant Executive Engineer">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Farmers" target="Executive Engineer">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Farmers" target="Superintending Engineer">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Farmers" target="Chief Engineer">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Farmers" target="Newly Developed Agricultural Implements">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Farmers" target="Conventional Machinery">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Assistant Executive Engineer" target="Harvesting Programme">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Executive Engineer" target="Harvesting Programme">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Superintending Engineer" target="Harvesting Programme">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Chief Engineer" target="Harvesting Programme">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="National Agriculture Development Programme (Nadp)" target="Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Tractor" target="Agricultural Engineering Department">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Bulldozer" target="Agricultural Engineering Department">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Tractor Mounted Combine Harvester" target="Agricultural Engineering Department">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Class Crop Tiger Combine Harvesters Rubber Track Type" target="Agricultural Engineering Department">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Agricultural Mechanisation" target="Newly Developed Agricultural Implements">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Agricultural Mechanisation" target="Conventional Machinery">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Rain Water Harvesting And Runoff Management Programme" target="Farmers">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Nabard Assisted Rain Water Harvesting Programme" target="Farmers">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Kanchipuram">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Thiruvallur">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Villupuram">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Cuddalore">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Vellore">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Salem">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Erode">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Namakkal">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Trichy">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Perambalur">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Karur">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Dindigul">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Theni">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Virudhunagar">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Ramnad">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Sivaganga">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Thoothukudi">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Coimbatore">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Nilgiris">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Percolation Ponds">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Check Dams">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Farm Ponds">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Unused Wells">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Harvesting Programme" target="Village Tanks">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Village Development Association" target="Harvesting Programme">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Watershed Association" target="Harvesting Programme">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Replacement Of Old Pumpsets With New Pumpsets" target="All Districts (Except Chennai)">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Replacement Of Old Pumpsets With New Pumpsets" target="Replacement Of Old, Inefficient Electrical Pumpsets With New Bis Pumpsets And Renewal Of Electrical Accessories">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Replacement Of Old Pumpsets With New Pumpsets" target="Assistant Executive Engineer, Aed In The Revenue Division">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Replacement Of Old Pumpsets With New Pumpsets" target="Executive Engineer, Aed In The District">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Replacement Of Old Pumpsets With New Pumpsets" target="Superintending Engineer, Aed In The Region">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Replacement Of Old Pumpsets With New Pumpsets" target="Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="The Farmers Having Agricultural Wells With Old, Inefficient Electrical Pump Sets In All The Districts Of Tamil Nadu (Except Chennai)" target="Subsidy For Sc/St Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="The Farmers Having Agricultural Wells With Old, Inefficient Electrical Pump Sets In All The Districts Of Tamil Nadu (Except Chennai)" target="Subsidy For Other Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Crop Insurance Scheme" target="State Government">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Crop Insurance Scheme" target="Agriculture Department">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Crop Insurance Scheme" target="Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Women Self Help Groups" target="Conoweeder">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Women Self Help Groups" target="Marker">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Agriculture Department">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Agricultural Insurance Corporation">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Small And Marginal Farmers">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Farmers Enrolled In This Insurance Scheme">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Paddy">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Banana">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Tapioca">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Ginger">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Turmeric">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Pineapple">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Karnataka">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="National Agricultural Insurance Scheme (Nais)" target="General Insurance Corporation Of India (Gic)">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Nais_Scheme" target="Agricultural_Insurance_Corporation">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Nais_Scheme" target="Kerala">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Coconut_Crop_Insurance_Scheme" target="National_Agricultural_Insurance_Company">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Any_Farmer_Covered" target="Nais_Scheme">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Subsidy" target="Nais_Scheme">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Eligibility_Criteria" target="Nais_Scheme">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Agriculture_Department" target="Nais_Scheme">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Local_Self_Government_Institutions" target="Nais_Scheme">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Integrated Pest Management System" target="State Government">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Integrated Pest Management System" target="Agriculture Department">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Integrated Pest Management System" target="Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Integrated Pest Management System" target="Other">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Integrated Pest Management System" target="Http://Www.Keralaagriculture.Gov.In">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Sustainable Development Of Rice Based Farming System" target="State Government">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Sustainable Development Of Rice Based Farming System" target="Agriculture Department">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Sustainable Development Of Rice Based Farming System" target="Kudumbasree">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Sustainable Development Of Rice Based Farming System" target="Individual">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Sustainable Development Of Rice Based Farming System" target="Family">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Sustainable Development Of Rice Based Farming System" target="Community">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Sustainable Development Of Rice Based Farming System" target="Women">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Sustainable Development Of Rice Based Farming System" target="Children">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Sustainable Development Of Rice Based Farming System" target="Any Farmer Engaged In Cultivation Of Rice">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Sustainable Development Of Rice Based Farming System" target="Http://Www.Keralaagriculture.Gov.In">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Rashtriya Krishi Vikas Yojana (Rkvy)" target="Central Government">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Rashtriya Krishi Vikas Yojana (Rkvy)" target="Agriculture Department">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Rashtriya Krishi Vikas Yojana (Rkvy)" target="Local Self Government Institutions">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Rashtriya Krishi Vikas Yojana (Rkvy)" target="Any Farmer Engaged In Cultivation Of Rice">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Rashtriya Krishi Vikas Yojana (Rkvy)" target="Http://Www.Keralaagriculture.Gov.In">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Rashtriya Krishi Vikas Yojana (Rkvy)" target="Karnataka">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Agricultural Plan Of The State" target="Yield Gap Reduction">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Agricultural Plan Of The State" target="Maximisation Of Returns To Farmers">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Agricultural Plan Of The State" target="Quantifiable Changes In Production">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Allocation For The Scheme" target="Beneficiaries">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Allocation For The Scheme" target="Benefits">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Eligibility Criteria" target="How To Avail">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Marco Management Rice Development" target="Seed Production Programmes">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Marco Management Rice Development" target="Land And Infrastructure Development">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Marco Management Rice Development" target="Assistance For Purchase Of Hyv Seed">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Marco Management Rice Development" target="Assistance For Soil Ameliorants">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Marco Management Rice Development" target="Plant Protection In Rice">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Marco Management Rice Development" target="Promotion Of Inm In Rice">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Marco Management Rice Development" target="Assistance For Seedicides">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Minikit Programme For Rice" target="Karnataka">
+      <data key="d1">OPERATES_IN</data>
+    </edge>
+    <edge source="Minikit Programme For Rice" target="Sponsored By Central Government">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Minikit Programme For Rice" target="Funding Pattern - 100% Funded By Government Of India">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Minikit Programme For Rice" target="Ministry/Department - Department Of Agriculture &amp; Cooperation">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Minikit Programme For Rice" target="Objective - Increase Productivity">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Integrated Pest Management" target="State Departments Of Agriculture">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Integrated Pest Management" target="Plant Protection Adviser">
+      <data key="d1">CONTACT_OFFICER</data>
+    </edge>
+    <edge source="Gramin Bhandaran Yojna" target="State Departments Of Agriculture">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Pledge Loan Scheme" target="Financial Institutions/Banks">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Pledge Loan Scheme" target="Agricultural Marketing Infrastructure">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Pledge Loan Scheme" target="Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="National Agriculture Policy" target="Task Force On Agricultural Credit">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Task Force On Agricultural Credit" target="Co-Operatives">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Task Force On Agricultural Credit" target="Commercial Banks">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Task Force On Agricultural Credit" target="Regional Rural Banks">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Institutional Credit" target="Co-Operatives">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Institutional Credit" target="Commercial Banks">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Institutional Credit" target="Regional Rural Banks">
+      <data key="d1">OFFERS_SUBSIDY</data>
+    </edge>
+    <edge source="Short Term Loan" target="Crop Loan">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Medium Term Loan" target="Produce Marketing Loan">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Long Term Loan" target="Kisan Credit Card Scheme (Kccs)">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Crop Loan" target="Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Produce Marketing Loan" target="Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Kisan Credit Card Scheme (Kccs)" target="Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Agricultural Term Loan" target="Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Integrated Cereal Development Programme (Icdp)-Rice" target="Central Government">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Integrated Cereal Development Programme (Icdp)-Rice" target="Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Integrated Cereal Development Programme (Icdp)-Rice" target="Field Demonstration">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Integrated Cereal Development Programme (Icdp)-Rice" target="Farmers Field School">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Integrated Cereal Development Programme (Icdp)-Rice" target="Ipm Demonstration">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Integrated Cereal Development Programme (Icdp)-Rice" target="Seed Distribution">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Integrated Cereal Development Programme (Icdp)-Rice" target="Farmers Training">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Integrated Cereal Development Programme (Icdp)-Rice" target="Sprayer P.P. Equipment">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Integrated Cereal Development Programme (Icdp)-Rice" target="Hand Tool">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Integrated Cereal Development Programme (Icdp)-Rice" target="Farm Implements">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Integrated Cereal Development Programme (Icdp)-Rice" target="Power Tiller">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Sprayer P.P. Equipment" target="Subsidy Details">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Hand Tool" target="Subsidy Details">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Farm Implements" target="Subsidy Details">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Power Tiller" target="Subsidy Details">
+      <data key="d1">COVERS_MACHINERY</data>
+    </edge>
+    <edge source="Eligibility Criteria - All Categories Of Farmers" target="Subsidy Details">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Beneficiaries - Individual, Family, Community, Women, Other" target="Subsidy Details">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="How To Avail - District Agriculture Officer" target="Eligibility Criteria - All Categories Of Farmers">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Eligibility Criteria - All States" target="Minikit Programme For Rice">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="How To Avail - State Departments Of Agriculture" target="Minikit Programme For Rice">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Minimum Support Price Scheme" target="Eligibility Criteria - All Categories Of Farmers">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+    <edge source="Minimum Support Price Scheme" target="Commission For Agricultural Costs And Prices">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Minimum Support Price Scheme" target="National Agricultural Co-Operative Marketing Federation">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Minimum Support Price Scheme" target="State Departments Of Agriculture">
+      <data key="d1">MANAGED_BY</data>
+    </edge>
+    <edge source="Minimum Support Price Scheme" target="Paddy">
+      <data key="d1">ELIGIBLE_FOR</data>
+    </edge>
+  </graph>
+</graphml>
